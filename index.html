@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowerShop</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Serif:wght@700&family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-[#f5f8ff] text-[#111111]">
+    <header class="site-navbar">
+      <nav class="flex items-center justify-between gap-8">
+        <a href="#" class="inline-flex items-center">
+          <img src="./assets/logo.png" alt="Faugei Flower Shop logo" class="logo-image" />
+        </a>
+
+        <ul class="nav-menu flex items-center gap-10">
+          <li><a href="#" class="nav-link nav-link-active">Home</a></li>
+          <li><a href="#" class="nav-link">Shop</a></li>
+          <li><a href="#" class="nav-link">About us</a></li>
+          <li>
+            <a href="#" class="cart-link flex items-center gap-2">
+              <svg
+                class="cart-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="18" cy="20" r="1"></circle>
+                <path d="M3 4h2l2.1 10.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 7H7"></path>
+              </svg>
+              <span>Cart ($56)</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              <span class="text-black">ALWAYS </span>
+              <span class="text-[#eb6d2f]">FRESH</span><br />
+              <span class="text-[#eb6d2f]">FLOWERS</span>
+            </h1>
+            <p class="hero-text">
+              Indulge your senses with the beauty and fragrance of our fresh flower shop. From
+              classic roses to exotic blooms, we offer a wide variety of fresh flowers that are
+              perfect for any occasion.
+            </p>
+          </div>
+
+          <div class="hero-image-wrap">
+            <img
+              src="assets/hero-flower.png"
+              alt="Fresh flower bouquet"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
