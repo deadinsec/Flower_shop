@@ -14,6 +14,12 @@ todos:
   - id: desktop-responsive
     content: Define desktop-only breakpoints/tweaks (no mobile layout yet) to prevent overflow and keep proportions.
     status: completed
+  - id: our-plants-spec
+    content: Plan Our Plants section with 8 cards (2x4), Inter typography, and add-to-cart buttons using sample image asset.
+    status: completed
+  - id: our-plants-responsive
+    content: Define responsive behavior for product grid and card/button sizing while keeping 150px desktop side margins.
+    status: completed
 isProject: false
 ---
 
@@ -116,11 +122,70 @@ isProject: false
 - First part (**Navbar + Hero**) is implemented in:
   - `[index.html](index.html)`
   - `[styles.css](styles.css)`
+- Second part (**Our Plants**) is implemented in:
+  - `[index.html](index.html)`
+  - `[styles.css](styles.css)`
 - This plan file is updated to reflect latest implemented code and asset naming.
+
+## Phase 2 Plan: Our Plants Section
+
+### Scope
+- Add an **Our Plants** product section below the hero.
+- Desktop target: **8 products** in a **2 rows x 4 columns** grid.
+- Each product card includes:
+  - product image
+  - product name (`Lily Blossom`)
+  - price (`20 USD`)
+  - `ADD TO CART` button
+
+### Content and assets
+- Section heading:
+  - text: `Our Plants`
+  - style: match screenshot (`Our` accent color + `Plants` black)
+- Section description text: same wording style as screenshot.
+- Product image asset for all cards:
+  - `assets/sample-flower-image.png`
+
+### Typography
+- Use **Inter** for this section content:
+  - description text
+  - card title
+  - price
+  - button text
+- Keep heading color treatment from screenshot while preserving visual consistency with existing page.
+
+### Layout and spacing
+- Keep horizontal margins consistent with previous sections:
+  - **150px left/right** on desktop.
+- Use a centered section container aligned with existing page rhythm.
+- Cards should have consistent vertical spacing between image, text, and button.
+
+### Responsive behavior
+- Desktop/laptop: 4 columns.
+- Tablet: reduce to 2 columns.
+- Mobile (fallback until mobile design is provided): single column.
+- Ensure:
+  - images scale without distortion (`width: 100%`, `height: auto`)
+  - buttons remain full card width and readable
+  - spacing remains balanced at each breakpoint
+
+### Target files to update in implementation
+- `[index.html](index.html)`:
+  - add Our Plants section markup after hero
+- `[styles.css](styles.css)`:
+  - add section, card-grid, card, and button styles
+  - add responsive grid breakpoints for 4/2/1 columns
+
+### Acceptance checklist (Phase 2)
+- Our Plants section appears below hero and matches screenshot structure.
+- Exactly **8 cards** render in desktop (2x4 layout).
+- Every card has a visible **ADD TO CART** button.
+- Section uses `assets/sample-flower-image.png` for product imagery.
+- Inter typography is applied for section body/card/button text.
+- Section respects desktop side margins and remains responsive.
 
 ## Next steps (later iterations)
 - When you provide **mobile designs**, implement:
   - mobile nav (hamburger vs stacked)
   - hero stacking order and type scale
-- After you provide **main section** screenshot(s): extend plan + implement.
 - After **footer** screenshot: extend plan + implement.
